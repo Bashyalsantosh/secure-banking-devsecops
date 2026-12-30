@@ -1,0 +1,10 @@
+aws_region = "ap-south-1"
+project_name = "banking-cloud-foundation"
+environment = "dev"
+vpc_cidr = "10.40.0.0/16"
+availability_zones = ["ap-south-1a", "ap-south-1b"]
+kubernetes_version = "1.30"
+node_instance_types = ["t3.medium"]
+node_desired_size = 2
+node_min_size = 2
+node_max_size = 4
