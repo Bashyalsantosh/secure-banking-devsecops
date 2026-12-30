@@ -8,6 +8,8 @@ resource "aws_backup_plan" "daily" {
     rule_name = "daily"
     target_vault_name = aws_backup_vault.this.name
     schedule = "cron(0 19 ? * * *)"
-    lifecycle { delete_after = 35 }
+    lifecycle {
+      delete_after = 35
+    }
   }
 }
